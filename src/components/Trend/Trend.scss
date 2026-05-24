@@ -1,0 +1,14 @@
+#trends {
+    margin: 150px 0;
+    .trends {
+        h2 {
+            font-size: 4rem;
+            font-weight: 400;
+        }
+        .trends-movies {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+}

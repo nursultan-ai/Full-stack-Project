@@ -1,0 +1,42 @@
+#header{
+    .header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        backdrop-filter: blur(10px);
+        background: rgba(158,158,158, 0.1);
+        margin: 15px 0;
+        padding: 0px 40px;
+        border-radius: 20px;         
+
+        .header-nav{
+            display: flex;
+            align-items: center;
+            gap: 80px;
+            nav{
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                li{
+                    list-style: none;
+                    a{
+                        font-size: 1.1rem;
+                        font-weight: 600;
+                        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                        color: #091E51;
+
+                    }
+                }
+            }
+        }
+        .header-icons{
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            svg{
+                cursor: pointer;
+            }
+        }
+    }
+}
